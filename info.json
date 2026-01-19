@@ -1,0 +1,12 @@
+{
+    "name": "fun-age",
+    "version": "0.0.1",
+    "title": "Fun Age",
+    "author": "exfret",
+    "factorio_version": "2.0",
+    "description": "Have Fun in Space!",
+    "dependencies": [
+        "base",
+        "space-age"
+    ]
+}
