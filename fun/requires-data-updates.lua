@@ -1,0 +1,1 @@
+require("fun.misc.base-game-updates")

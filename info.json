@@ -7,6 +7,7 @@
     "description": "Have Fun in Space!",
     "dependencies": [
         "base",
-        "space-age"
+        "space-age",
+        "Krastorio2Assets"
     ]
 }

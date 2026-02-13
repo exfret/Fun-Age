@@ -1,0 +1,1 @@
+require("fun.requires-data-updates")
