@@ -1,4 +1,5 @@
 Currently working on:
+  * Adding old features back in
 
 Large features:
 

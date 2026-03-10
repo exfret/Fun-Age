@@ -8,6 +8,10 @@ local fish5 = table.deepcopy(data.raw.capsule["raw-fish"])
 fish5.name = "fish-5"
 local fish6 = table.deepcopy(data.raw.capsule["raw-fish"])
 fish6.name = "fish-6"
+local fish7 = table.deepcopy(data.raw.capsule["raw-fish"])
+fish7.name = "fish-7"
+local fish8 = table.deepcopy(data.raw.capsule["raw-fish"])
+fish8.name = "fish-8"
 
 data:extend({
     {
@@ -18,6 +22,15 @@ data:extend({
         icon_size = 64,
         stack_size = 100,
         hidden = true,
+    },
+    {
+        type = "item",
+        name = "character-corpse",
+        subgroup = "raw-resource",
+        -- TODO: Order
+        icon = "__fun-age__/graphics/icons/character-corpse.png",
+        icon_size = 64,
+        stack_size = 10,
     },
     {
         type = "item",
@@ -33,4 +46,6 @@ data:extend({
     fish4,
     fish5,
     fish6,
+    fish7,
+    fish8,
 })

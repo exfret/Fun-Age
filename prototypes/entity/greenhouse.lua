@@ -88,7 +88,7 @@ data:extend({
                     {
                         filename = "__Krastorio2Assets__/buildings/greenhouse/greenhouse.png",
                         priority = "high",
-                        scale = scale,
+                        scale = 0.5,
                         width = 512,
                         height = 512,
                         frame_count = 1,
@@ -96,7 +96,7 @@ data:extend({
                     {
                         filename = "__Krastorio2Assets__/buildings/greenhouse/greenhouse-sh.png",
                         priority = "high",
-                        scale = scale,
+                        scale = 0.5,
                         width = 512,
                         height = 512,
                         shift = { 0.32, 0 },
@@ -110,7 +110,7 @@ data:extend({
                     draw_as_light = true,
                     animation = {
                         filename = "__Krastorio2Assets__/buildings/greenhouse/greenhouse-light.png",
-                        scale = scale,
+                        scale = 0.5,
                         width = 512,
                         height = 512,
                         frame_count = 1,
@@ -121,7 +121,7 @@ data:extend({
                 {
                     animation = {
                         filename = "__Krastorio2Assets__/buildings/greenhouse/greenhouse-working.png",
-                        scale = scale,
+                        scale = 0.5,
                         width = 512,
                         height = 512,
                         frame_count = 10,

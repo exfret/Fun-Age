@@ -23,7 +23,7 @@ data:extend({
             { type = "fluid", name = "distilled-green", amount = 1},
         },
         results = {
-            { type = "item", name = "light-green-science-pack", amount = 1 },
+            { type = "item", name = "dark-green-science-pack", amount = 1 },
         },
         energy_required = 6,
         enabled = false,

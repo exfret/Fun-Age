@@ -4,6 +4,7 @@ require("categories.recipe-category")
 
 require("entity.greenhouse")
 require("entity.solid-steam-engine")
+require("entity.supporter-fish")
 require("entity.unboiler")
 
 require("item.green")
